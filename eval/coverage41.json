@@ -1,0 +1,2469 @@
+{
+  "summary": {
+    "method": "每个真题训练点单独作为首次学习起点，用固定输入回放下一次选句。衡量语料可用性，不代表用户学习效果。基线为原题再练。",
+    "baselineFresh": 0,
+    "questions": 347,
+    "uniqueExcerpts": 315,
+    "news": 48,
+    "distinctSources": 12,
+    "byExam": {
+      "4": {
+        "items": 110,
+        "uniqueExcerpts": 108,
+        "same": 65,
+        "sameExam": 22,
+        "otherExam": 20,
+        "report": 3
+      },
+      "6": {
+        "items": 110,
+        "uniqueExcerpts": 107,
+        "same": 83,
+        "sameExam": 10,
+        "otherExam": 15,
+        "report": 2
+      },
+      "k": {
+        "items": 127,
+        "uniqueExcerpts": 100,
+        "same": 77,
+        "sameExam": 35,
+        "otherExam": 14,
+        "report": 1
+      }
+    },
+    "alternateExams": 116,
+    "alternateReports": 6
+  },
+  "transfer": [
+    {
+      "exam": "k",
+      "from": "k-2019_2",
+      "to": "k-2019_2",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_1",
+      "to": "k-2022_1",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2018_3",
+      "to": "k-2018_3",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2010_5",
+      "to": "link-2026-accounts",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_3",
+      "to": "link-2012-a-host-of",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2013_13",
+      "to": "k@4-2021-6-3_26",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_17",
+      "to": "k-2025_17",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2011_28",
+      "to": "k-2011_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2015_32",
+      "to": "k-2015_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2018_35",
+      "to": "k-2018_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_14",
+      "to": "k-2025_9",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_19",
+      "to": "k-2019_19",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_2",
+      "to": "k-2020_2",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_5",
+      "to": "link-2026-issued",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_16",
+      "to": "link-2025-employed",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_17",
+      "to": "k-2017_17",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_12",
+      "to": "k-2024_12",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_6",
+      "to": "k-2025_6",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_16",
+      "to": "k-2020_16",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2023_10",
+      "to": "k-2023_10",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2017-12-1_28",
+      "to": "4-2017-12-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2018-06-1_30",
+      "to": "4-2018-06-1_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2019-06-1_27",
+      "to": "4-2019-06-1_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-2_34",
+      "to": "4-2021-12-2_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-3_35",
+      "to": "4-2022-12-3_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2017-06-1_33",
+      "to": "4-2017-06-1_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2020-12-1_33",
+      "to": "4-2020-12-1_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-1_33",
+      "to": "4-2024-6-2_28",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-12-1_35",
+      "to": "4@link-2013-assume",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-1_32",
+      "to": "4-2025-12-1_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-2_29",
+      "to": "4-2021-6-2_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-2_31",
+      "to": "4-2021-6-2_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-3_33",
+      "to": "4@link-2026-shape",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-1_28",
+      "to": "4-2024-6-1_35",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-2_29",
+      "to": "4@6-2023-12-2_27",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-3_30",
+      "to": "4-2023-12-3_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-6-3_33",
+      "to": "4-2023-6-3_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-2_26",
+      "to": "4-2025-12-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-2_33",
+      "to": "4-2025-12-2_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-2_34",
+      "to": "4-2025-6-2_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-06-1_27",
+      "to": "6-2021-06-1_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-1_31",
+      "to": "6-2022-12-1_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-2_29",
+      "to": "6-2022-12-2_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2020-12-1_28",
+      "to": "6-2020-12-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-06-1_34",
+      "to": "6-2022-06-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-1_29",
+      "to": "6-2021-12-1_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-06-1_28",
+      "to": "6-2023-06-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-06-1_31",
+      "to": "6-2024-06-1_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-1_33",
+      "to": "6-2021-12-1_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-2_32",
+      "to": "6-2021-12-2_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-6-1_32",
+      "to": "6-2021-6-1_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-2_30",
+      "to": "6-2022-12-2_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-3_31",
+      "to": "6-2022-12-3_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-6-1_32",
+      "to": "6-2022-6-1_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-1_30",
+      "to": "6-2023-12-1_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-6-2_30",
+      "to": "6@link-2024-at-odds-with",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-1_28",
+      "to": "6@link-2025-appeal",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-2_26",
+      "to": "6-2024-12-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-3_30",
+      "to": "6-2024-12-3_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-1_28",
+      "to": "6-2025-12-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_11",
+      "to": "k-2021_11",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2008_15",
+      "to": "k-2008_15",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2023_17",
+      "to": "k-2023_17",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_17",
+      "to": "k-2024_17",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2002_27",
+      "to": "k@4-2021-12-1_30",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2004_23",
+      "to": "k-2004_23",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2005_37",
+      "to": "k-2005_37",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2009_23",
+      "to": "k-2009_23",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2012_26",
+      "to": "k-2012_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2016_11",
+      "to": "k-2016_11",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2016_17",
+      "to": "link-2016-retain",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2016_19",
+      "to": "k-2016_19",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2016_2",
+      "to": "k-2016_2",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_10",
+      "to": "k-2017_10",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_15",
+      "to": "k-2017_15",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_16",
+      "to": "k-2017_16",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_19",
+      "to": "k-2023_11",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_5",
+      "to": "k-2017_5",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_7",
+      "to": "k-2017_7",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2018_10",
+      "to": "k-2018_15",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2018_15",
+      "to": "k-2018_10",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2018_2",
+      "to": "k-2018_2",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_11",
+      "to": "k-2019_11",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_16",
+      "to": "k-2019_9",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_18",
+      "to": "k-2019_18",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_20",
+      "to": "k-2019_4",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_4",
+      "to": "k-2019_20",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_6",
+      "to": "k-2019_6",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_10",
+      "to": "k-2021_3",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_12",
+      "to": "k-2020_12",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_15",
+      "to": "k-2020_15",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_17",
+      "to": "k-2020_17",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_19",
+      "to": "k-2020_19",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_3",
+      "to": "k-2020_3",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_6",
+      "to": "k-2020_11",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_1",
+      "to": "k-2021_1",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_10",
+      "to": "k-2021_10",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_12",
+      "to": "k-2021_12",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_14",
+      "to": "k-2018_35+",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_4",
+      "to": "k@4-2023-12-3_33",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_5",
+      "to": "k-2025_19",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_11",
+      "to": "k-2022_11",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_14",
+      "to": "k-2022_14",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_15",
+      "to": "k-2022_15",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_17",
+      "to": "k-2022_17",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_20",
+      "to": "k-2022_20",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_4",
+      "to": "k-2022_4",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_7",
+      "to": "k-2022_7",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_9",
+      "to": "k-2022_9",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2023_12",
+      "to": "k-2023_12",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2023_15",
+      "to": "k-2023_15",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2023_7",
+      "to": "k@report-2026-12-11-1",
+      "change": "report",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2023_8",
+      "to": "k-2023_8",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_10",
+      "to": "k-2024_10",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_13",
+      "to": "k-2024_13",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_19",
+      "to": "k-2024_19",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_20",
+      "to": "k-2024_20",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_5",
+      "to": "k-2024_5",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_8",
+      "to": "k-2024_8",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_1",
+      "to": "k-2025_1",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_11",
+      "to": "k-2025_11",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_14",
+      "to": "k-2025_14",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_19",
+      "to": "k-2021_5",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_20",
+      "to": "k-2025_20",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_4",
+      "to": "k-2025_4",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_5",
+      "to": "k-2025_5",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_9",
+      "to": "k-2019_16",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_18",
+      "to": "k@6-2023-12-3_33",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_18",
+      "to": "k@4-2025-12-1_29",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2023_11",
+      "to": "k-2017_19",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_1",
+      "to": "k-2024_1",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_13",
+      "to": "k-2025_13",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_9",
+      "to": "k-2019_14",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_13",
+      "to": "k-2019_13",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2019_20+",
+      "to": "k-2019_20+",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2018_10+",
+      "to": "k-2018_10+",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2024_15",
+      "to": "k@4-2021-12-2_35",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_4+",
+      "to": "k-2021_1+",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_1+",
+      "to": "k-2021_4+",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2017_7+",
+      "to": "link-2007-examine",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_11+",
+      "to": "k-2021_11+",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-1_28",
+      "to": "4-2021-12-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-06-1_34",
+      "to": "4@k-2022_3",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-1_35",
+      "to": "4-2024-12-3_29",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-06-1_35",
+      "to": "4-2023-06-1_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-06-1_29",
+      "to": "4-2024-06-1_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-06-1_29",
+      "to": "4-2025-06-1_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2017-06-1_27",
+      "to": "6-2017-06-1_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-1_29",
+      "to": "4-2021-12-1_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-1_30",
+      "to": "4@k-2002_27",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-1_34",
+      "to": "4-2021-12-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-1_35",
+      "to": "4-2021-6-3_26",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-2_32",
+      "to": "4-2021-12-2_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-2_35",
+      "to": "4@k-2024_15",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-3_27",
+      "to": "4-2021-12-3_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-3_28",
+      "to": "4@k-2021_5",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-3_33",
+      "to": "4-2024-6-1_26",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-12-3_34",
+      "to": "4-2022-12-1_34",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-2_26",
+      "to": "4-2021-6-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-2_28",
+      "to": "4@report-2026-11-23-2",
+      "change": "report",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-2_30",
+      "to": "4@k-2021_14",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-2_33",
+      "to": "4-2021-6-2_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-2_35",
+      "to": "4-2021-6-2_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-3_26",
+      "to": "4-2021-12-1_35",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-3_30",
+      "to": "4-2021-12-1_35",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2021-6-3_31",
+      "to": "4-2021-6-3_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-1_26",
+      "to": "4-2022-12-1_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-1_31",
+      "to": "4@report-2026-12-08-1",
+      "change": "report",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-1_34",
+      "to": "4-2021-12-3_34",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-2_26",
+      "to": "4-2024-6-2_28+",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-2_27",
+      "to": "4-2023-12-3_33",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-2_30",
+      "to": "4-2022-12-2_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-2_34",
+      "to": "4@6-2021-12-2_31",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-2_35",
+      "to": "4-2022-12-2_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-3_30",
+      "to": "4-2022-12-3_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-12-3_34",
+      "to": "4-2022-12-3_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-6-2_26",
+      "to": "4-2022-6-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-6-2_33",
+      "to": "4-2022-6-2_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-6-2_34",
+      "to": "4@k-2022_1+",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-9-1_26",
+      "to": "4-2022-9-1_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-9-1_27",
+      "to": "4@6-2022-12-3_26",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-9-1_28",
+      "to": "4-2022-9-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-9-1_32",
+      "to": "4-2022-9-1_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2022-9-1_35",
+      "to": "4-2022-9-1_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-1_34",
+      "to": "4-2023-12-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-2_27",
+      "to": "4-2023-12-2_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-2_34",
+      "to": "4@6-2022-6-2_31",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-2_35",
+      "to": "4-2023-12-2_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-3_31",
+      "to": "4-2024-6-2_34",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-3_32",
+      "to": "4-2023-12-3_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-12-3_33",
+      "to": "4-2022-12-2_27",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-6-2_28",
+      "to": "4@6-2021-12-2_27",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-6-2_30",
+      "to": "4-2023-6-2_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-6-2_31",
+      "to": "4@6-2025-12-2_30",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-6-3_29",
+      "to": "4-2023-6-3_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-6-3_32",
+      "to": "4-2023-6-3_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2023-6-3_35",
+      "to": "4-2023-6-3_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-12-1_28",
+      "to": "4@report-2026-12-18-1",
+      "change": "report",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-12-1_32",
+      "to": "4-2024-12-1_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-12-1_34",
+      "to": "4-2024-12-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-12-2_32",
+      "to": "4-2024-12-2_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-12-3_27",
+      "to": "4-2025-12-2_31",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-12-3_29",
+      "to": "4-2022-12-1_35",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-12-3_31",
+      "to": "4-2024-12-3_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-1_30",
+      "to": "4-2021-12-3_34",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-1_31",
+      "to": "4@k-2008_15+",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-1_35",
+      "to": "4-2023-12-1_28",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-2_26",
+      "to": "4-2024-6-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-2_27",
+      "to": "4@link-2017-concrete",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-2_28",
+      "to": "4-2023-12-1_33",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-2_34",
+      "to": "4-2023-12-3_31",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-3_28",
+      "to": "4-2024-6-3_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-3_31",
+      "to": "4-2024-6-3_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-3_32",
+      "to": "4@6-2023-3-1_31",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-3_33",
+      "to": "4-2024-6-3_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-1_29",
+      "to": "4@k-2022_18",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-1_30",
+      "to": "4-2025-12-1_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-2_30",
+      "to": "4-2025-12-2_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-2_31",
+      "to": "4-2024-12-3_27",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-3_32",
+      "to": "4@6-2025-6-3_29",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-12-3_33",
+      "to": "4-2025-12-3_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-1_30",
+      "to": "4-2025-6-1_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-2_32",
+      "to": "4-2025-6-2_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-3_30",
+      "to": "4-2025-6-3_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-3_32",
+      "to": "4-2025-6-3_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-3_34",
+      "to": "4-2025-6-3_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2018-06-1_28",
+      "to": "6-2018-06-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2018-12-1_34",
+      "to": "6-2018-12-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2019-06-1_30",
+      "to": "6-2019-06-1_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-1_35",
+      "to": "6-2024-12-1_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-1_30",
+      "to": "6-2025-12-1_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-1_32",
+      "to": "6-2021-12-1_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-1_34",
+      "to": "6@k-2021_14",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-2_26",
+      "to": "6-2021-12-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-2_27",
+      "to": "6-2025-12-3_33",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-2_28",
+      "to": "6-2021-12-2_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-2_31",
+      "to": "6@4-2022-12-2_34",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-2_33",
+      "to": "6-2021-12-2_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-12-2_35",
+      "to": "6-2021-12-2_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-6-1_28",
+      "to": "6-2021-6-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-6-1_30",
+      "to": "6-2021-6-1_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-6-2_26",
+      "to": "6-2021-6-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-6-2_28",
+      "to": "6-2021-6-2_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-6-2_34",
+      "to": "6-2021-6-2_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-6-3_31",
+      "to": "6-2021-6-3_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-6-3_33",
+      "to": "6-2021-6-3_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-1_27",
+      "to": "6-2022-12-3_29",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-1_34",
+      "to": "6-2022-12-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-2_26",
+      "to": "6-2022-12-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-2_27",
+      "to": "6-2022-12-2_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-2_32",
+      "to": "6-2022-12-2_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-2_33",
+      "to": "6-2023-12-3_28",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-2_35",
+      "to": "6-2022-12-2_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-3_26",
+      "to": "6@4-2022-9-1_27",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-3_28",
+      "to": "6@4-2021-12-3_33",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-3_29",
+      "to": "6-2022-12-1_27",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-12-3_30",
+      "to": "6-2022-12-3_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-6-1_26",
+      "to": "6-2022-6-1_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-6-1_30",
+      "to": "6-2022-6-1_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-6-1_33",
+      "to": "6-2022-6-1_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-6-2_26",
+      "to": "6-2022-6-2_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-6-2_31",
+      "to": "6@4-2023-12-2_34",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2022-6-2_35",
+      "to": "6-2022-6-2_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-1_27",
+      "to": "6-2023-12-1_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-1_28",
+      "to": "6-2023-12-1_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-1_32",
+      "to": "6-2023-12-1_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-2_27",
+      "to": "6@4-2023-12-2_29",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-2_30",
+      "to": "6-2023-12-2_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-2_34",
+      "to": "6-2023-12-2_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-3_26",
+      "to": "6-2023-12-3_26",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-3_27",
+      "to": "6@k-2021_4",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-3_28",
+      "to": "6-2022-12-2_33",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-3_29",
+      "to": "6-2023-12-3_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-12-3_33",
+      "to": "6@k-2021_18",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-3-1_31",
+      "to": "6@4-2024-6-3_32",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-3-1_33",
+      "to": "6-2023-3-1_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-6-1_35",
+      "to": "6-2023-6-1_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-6-2_29",
+      "to": "6@4-2025-6-1_33",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-6-2_32",
+      "to": "6-2023-6-2_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-6-3_27",
+      "to": "6-2023-6-3_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-6-3_29",
+      "to": "6-2023-6-3_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2023-6-3_33",
+      "to": "6-2023-6-3_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-2_28",
+      "to": "6-2024-12-2_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-2_32",
+      "to": "6-2024-12-2_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-3_29",
+      "to": "6-2024-12-3_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-3_32",
+      "to": "6-2024-12-3_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-3_33",
+      "to": "6-2024-12-3_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-12-3_34",
+      "to": "report-2026-11-16-3",
+      "change": "report",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-6-1_34",
+      "to": "6-2024-6-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-6-2_28",
+      "to": "6-2024-6-2_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-6-2_33",
+      "to": "6-2024-6-2_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-6-2_35",
+      "to": "6-2024-6-2_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-6-3_30",
+      "to": "6-2024-6-3_30",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2024-6-3_31",
+      "to": "6-2024-6-3_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-1_29",
+      "to": "report-2026-01-21-3",
+      "change": "report",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-1_34",
+      "to": "6-2025-12-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-2_28",
+      "to": "6-2025-12-2_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-2_29",
+      "to": "6-2025-12-3_34",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-2_30",
+      "to": "6-2025-12-2_33+",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-2_33",
+      "to": "6-2025-12-2_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-3_31",
+      "to": "6-2025-12-3_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-3_34",
+      "to": "6-2025-12-2_29",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-3_35",
+      "to": "6-2025-12-3_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-6-1_31",
+      "to": "6-2025-6-1_31",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-6-1_34",
+      "to": "6-2025-6-1_34",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-6-2_29",
+      "to": "6-2025-6-2_29",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-6-3_28",
+      "to": "6-2025-6-3_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-6-3_32",
+      "to": "6-2025-6-3_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-6-3_33",
+      "to": "6-2025-6-3_33",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-6-3_35",
+      "to": "6-2025-6-3_35",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2020-12-1_28+",
+      "to": "6@k-2021_1+",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2021-06-1_27+",
+      "to": "6@4-2022-12-2_26",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2013_13+",
+      "to": "k-2013_13+",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_1+",
+      "to": "k-2023_4",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2008_15+",
+      "to": "k@4-2024-6-1_31",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2003_32",
+      "to": "k-2003_32",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2018_35+",
+      "to": "k-2021_14",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2020_11",
+      "to": "k-2020_6",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_3",
+      "to": "k-2020_10",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2021_5+",
+      "to": "k-2021_1+",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_10",
+      "to": "k-2022_10",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2022_3",
+      "to": "k@4-2022-06-1_34",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2023_4",
+      "to": "k-2022_1+",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_12",
+      "to": "k-2025_12",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_15",
+      "to": "k-2025_15",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "k-2025_18",
+      "to": "k-2025_18",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-2_33+",
+      "to": "6-2025-12-2_30",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-12-3_33",
+      "to": "6-2021-12-2_27",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "6",
+      "from": "6-2025-6-3_29",
+      "to": "6@4-2025-12-3_32",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-1_26",
+      "to": "4-2021-12-3_33",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2024-6-2_28+",
+      "to": "4-2022-12-2_26",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-1_33",
+      "to": "4@6-2023-6-2_29",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-2_28",
+      "to": "4-2025-6-2_28",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-3_27",
+      "to": "4-2025-6-3_27",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "4",
+      "from": "4-2025-6-3_30+",
+      "to": "4-2025-6-3_30+",
+      "change": "same",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "link-2007-examine",
+      "to": "k-2017_7+",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2012-a-host-of",
+      "to": "k-2017_3",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2012-patterns",
+      "to": "k@4-2023-12-1_33",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2013-assume",
+      "to": "k@4-2024-12-1_35",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2016-retain",
+      "to": "k-2016_17",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "link-2017-concrete",
+      "to": "k@4-2024-6-2_27",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2024-at-odds-with",
+      "to": "k@6-2023-6-2_30",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2025-employed",
+      "to": "k-2025_16",
+      "change": "sameExam",
+      "differentSource": false
+    },
+    {
+      "exam": "k",
+      "from": "link-2025-appeal",
+      "to": "k@6-2024-12-1_28",
+      "change": "otherExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2026-accounts",
+      "to": "k-2010_5",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2026-issued",
+      "to": "k-2020_5",
+      "change": "sameExam",
+      "differentSource": true
+    },
+    {
+      "exam": "k",
+      "from": "link-2026-shape",
+      "to": "k@4-2022-12-3_33",
+      "change": "otherExam",
+      "differentSource": true
+    }
+  ]
+}

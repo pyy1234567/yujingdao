@@ -1,0 +1,30 @@
+{
+  "version": "V2.3",
+  "total": 796,
+  "byExam": {
+    "4": 297,
+    "6": 283,
+    "k": 216
+  },
+  "byKind": {
+    "fill": 578,
+    "cloze": 203,
+    "read": 15
+  },
+  "bySkill": {
+    "word": 558,
+    "phrase": 150,
+    "passage": 8,
+    "scene": 6,
+    "context": 69,
+    "implicit": 5
+  },
+  "sourcePages": 98,
+  "removedListeningTranscriptItems": 13,
+  "activeScopes": [
+    "综合练习",
+    "词汇与语法",
+    "阅读理解"
+  ],
+  "sourcePagesAudit": "docs/BANK-V2.1-AUDIT.json records expansion snapshot before listening removal"
+}

@@ -1,0 +1,119 @@
+{
+  "source": "https://pilehvar.github.io/wic/package/WiC_dataset.zip",
+  "sha256": "f1a2fb67d903c5b9b1180f1035d4228f7c0254e8f5f868d556235457046bd4b2",
+  "trainingN": 5428,
+  "dev": {
+    "n": 638,
+    "accuracy": 0.542319749216301,
+    "brier": 0.24544733338390073,
+    "tp": 151,
+    "tn": 195,
+    "fp": 124,
+    "fn": 168
+  },
+  "test": {
+    "prior": {
+      "n": 1400,
+      "accuracy": 0.5,
+      "brier": 0.25,
+      "tp": 700,
+      "tn": 0,
+      "fp": 700,
+      "fn": 0
+    },
+    "contentOverlap": {
+      "n": 1400,
+      "accuracy": 0.5442857142857143,
+      "brier": 0.45571428571428574,
+      "tp": 83,
+      "tn": 679,
+      "fp": 21,
+      "fn": 617
+    },
+    "context": {
+      "n": 1400,
+      "accuracy": 0.5771428571428572,
+      "brier": 0.23897328585660443,
+      "tp": 343,
+      "tn": 465,
+      "fp": 235,
+      "fn": 357
+    }
+  },
+  "slices": {
+    "noun": {
+      "n": 831,
+      "accuracy": 0.5716004813477737,
+      "brier": 0.24186759458292956,
+      "tp": 242,
+      "tn": 233,
+      "fp": 176,
+      "fn": 180
+    },
+    "verb": {
+      "n": 569,
+      "accuracy": 0.5852372583479789,
+      "brier": 0.23474627258494157,
+      "tp": 101,
+      "tn": 232,
+      "fp": 59,
+      "fn": 177
+    },
+    "noSharedContent": {
+      "n": 1296,
+      "accuracy": 0.5594135802469136,
+      "brier": 0.24556539009752285,
+      "tp": 260,
+      "tn": 465,
+      "fp": 214,
+      "fn": 357
+    },
+    "sharedContent": {
+      "n": 104,
+      "accuracy": 0.7980769230769231,
+      "brier": 0.1568255253159277,
+      "tp": 83,
+      "tn": 0,
+      "fp": 21,
+      "fn": 0
+    }
+  },
+  "mistakes": [
+    {
+      "line": 209,
+      "lemma": "footing",
+      "same": false,
+      "score": 0.9662142215801972
+    },
+    {
+      "line": 584,
+      "lemma": "mail",
+      "same": false,
+      "score": 0.9571229663673955
+    },
+    {
+      "line": 263,
+      "lemma": "question",
+      "same": false,
+      "score": 0.9174232985722878
+    },
+    {
+      "line": 1275,
+      "lemma": "vengeance",
+      "same": true,
+      "score": 0.23758402501275466
+    },
+    {
+      "line": 1057,
+      "lemma": "elaborate",
+      "same": true,
+      "score": 0.24220795927222682
+    },
+    {
+      "line": 786,
+      "lemma": "enjoy",
+      "same": true,
+      "score": 0.2631107962173712
+    }
+  ]
+}

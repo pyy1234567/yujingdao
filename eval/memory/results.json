@@ -1,0 +1,174 @@
+{
+  "data": {
+    "url": "https://dataverse.harvard.edu/api/access/datafile/:persistentId?persistentId=doi:10.7910/DVN/N8XJME/UEPJVH",
+    "sha256": "26cf9b33f2e9b2e8aa9a8f262a017b30699ca2f625c56a12ce699d4ea7076873",
+    "rows": 12854226,
+    "english": 5014791,
+    "invalid": 0,
+    "first": "2013-02-28T20:15:04.000Z",
+    "cutoff": "2013-03-10T00:00:00.000Z",
+    "last": "2013-03-12T16:14:57.000Z",
+    "trainRows": 1944112,
+    "trainUsers": 18483,
+    "testRows": 538562,
+    "testUsers": 7947
+  },
+  "prior": 0.8963465,
+  "historyCoefficients": [
+    1.85209583,
+    0.37294024,
+    -0.67970868
+  ],
+  "coefficients": [
+    2.01247706,
+    0.35532897,
+    -0.68744839,
+    -0.10948076
+  ],
+  "prediction": {
+    "global": {
+      "n": 538562,
+      "observed": 0.8992382,
+      "forecast": 0.8963465,
+      "mse": 0.0705209,
+      "mae": 0.171241,
+      "crossEntropy": 0.326799
+    },
+    "smoothed": {
+      "n": 538562,
+      "observed": 0.8992382,
+      "forecast": 0.8984973,
+      "mse": 0.0700156,
+      "mae": 0.1626125,
+      "crossEntropy": 0.3264338
+    },
+    "history": {
+      "n": 538562,
+      "observed": 0.8992382,
+      "forecast": 0.897079,
+      "mse": 0.0689343,
+      "mae": 0.1664092,
+      "crossEntropy": 0.3202513
+    },
+    "memory": {
+      "n": 538562,
+      "observed": 0.8992382,
+      "forecast": 0.8964917,
+      "mse": 0.0688504,
+      "mae": 0.1664242,
+      "crossEntropy": 0.3195748
+    }
+  },
+  "slices": {
+    "seen1to3": {
+      "n": 122424,
+      "observed": 0.9038523,
+      "forecast": 0.8939454,
+      "mse": 0.0659935,
+      "mae": 0.1675235,
+      "crossEntropy": 0.3147615
+    },
+    "seen4to9": {
+      "n": 184558,
+      "observed": 0.9012413,
+      "forecast": 0.9023529,
+      "mse": 0.0673313,
+      "mae": 0.1613476,
+      "crossEntropy": 0.3183965
+    },
+    "seen10plus": {
+      "n": 231580,
+      "observed": 0.8952026,
+      "forecast": 0.8931667,
+      "mse": 0.0715714,
+      "mae": 0.1698889,
+      "crossEntropy": 0.3230583
+    },
+    "gapUnderDay": {
+      "n": 301604,
+      "observed": 0.9058408,
+      "forecast": 0.9038719,
+      "mse": 0.0649835,
+      "mae": 0.1568555,
+      "crossEntropy": 0.3025466
+    },
+    "gap1to7": {
+      "n": 127975,
+      "observed": 0.8962819,
+      "forecast": 0.893678,
+      "mse": 0.0681914,
+      "mae": 0.1689907,
+      "crossEntropy": 0.3285003
+    },
+    "gap7plus": {
+      "n": 108983,
+      "observed": 0.8844373,
+      "forecast": 0.8793716,
+      "mse": 0.0803257,
+      "mae": 0.1898914,
+      "crossEntropy": 0.3562182
+    },
+    "neverWrong": {
+      "n": 244469,
+      "observed": 0.9190925,
+      "forecast": 0.921726,
+      "mse": 0.0577236,
+      "mae": 0.1381361,
+      "crossEntropy": 0.280078
+    },
+    "previousErrors": {
+      "n": 294093,
+      "observed": 0.882734,
+      "forecast": 0.8755153,
+      "mse": 0.0780997,
+      "mae": 0.1899391,
+      "crossEntropy": 0.352407
+    },
+    "lowRecall": {
+      "n": 36997,
+      "observed": 0.0118463,
+      "forecast": 0.8751906,
+      "mse": 0.7542576,
+      "mae": 0.8633443,
+      "crossEntropy": 2.1654459
+    },
+    "predictedOver90": {
+      "n": 299235,
+      "observed": 0.9221218,
+      "forecast": 0.9245632,
+      "mse": 0.0555403,
+      "mae": 0.1337835,
+      "crossEntropy": 0.2729126
+    }
+  },
+  "ranking": {
+    "users": 7246,
+    "sessions": 31684,
+    "candidates": 523792,
+    "top3ErrorFraction": {
+      "global": 0.100809,
+      "smoothed": 0.1167515,
+      "history": 0.1158328,
+      "memory": 0.1172425,
+      "longestGap": 0.1057478
+    },
+    "memoryMinusBaselineCI95": {
+      "global": [
+        0.014781,
+        0.0179418
+      ],
+      "smoothed": [
+        -0.000624,
+        0.0015096
+      ],
+      "history": [
+        0.0006467,
+        0.0021628
+      ],
+      "longestGap": [
+        0.0094171,
+        0.0133917
+      ]
+    }
+  }
+}
